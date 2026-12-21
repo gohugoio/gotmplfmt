@@ -5,6 +5,7 @@
     "outDir": "out",
     "rootDir": "src",
     "lib": ["ES2020"],
+    "types": ["node", "vscode"],
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true
